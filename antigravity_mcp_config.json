@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "wholehomesizer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "wholehomesizer-mcp"
+      ],
+      "env": {
+        "WHOLEHOMESIZER_MCP_URL": "https://wholehomesizer.com/api/mcp"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.xcalibur73/wholehomesizer-mcp",
+  "version": "1.0.0",
+  "description": "Read-only HVAC Manual J / MCS heat loss, NEC 220.82 panel load calculation, and D1 AHRI / IRS QMID heat pump directory tools.",
+  "homepage": "https://wholehomesizer.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xcalibur73/wholehomesizer-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wholehomesizer.com/api/mcp"
+    }
+  ],
+  "tools": [
+    {
+      "name": "search_ahri_equipment",
+      "description": "Search WholeHomeSizer D1 AHRI certified heat pump models by brand, IRS QMID eligibility, and minimum COP at 5F (read-only, max 20 rows)."
+    },
+    {
+      "name": "calculate_heat_loss_btu",
+      "description": "Deterministic residential Manual J / MCS design heat-loss screening estimate from conditioned floor area, outdoor design temperature, and envelope insulation tier."
+    },
+    {
+      "name": "calculate_nec220_panel_load",
+      "description": "Deterministic NEC 220.82 optional residential electrical service load calculation returning total_va, total_amps_240v, and recommended_service_amps."
+    }
+  ]
+}

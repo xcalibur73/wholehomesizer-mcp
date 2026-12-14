@@ -1,0 +1,37 @@
+{
+  "name": "wholehomesizer-mcp",
+  "version": "1.0.0",
+  "description": "WholeHomeSizer Model Context Protocol (MCP) stdio-to-HTTP bridge for HVAC Manual J / MCS heat loss, NEC 220.82 panel load, and AHRI / IRS QMID equipment lookup.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "wholehomesizer-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test_mcp_server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xcalibur73/wholehomesizer-mcp.git"
+  },
+  "homepage": "https://wholehomesizer.com",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hvac",
+    "manual-j",
+    "heat-pump",
+    "ahri",
+    "nec-220",
+    "wholehomesizer",
+    "claude-desktop",
+    "cursor",
+    "antigravity"
+  ],
+  "author": "WholeHomeSizer",
+  "license": "MIT"
+}
