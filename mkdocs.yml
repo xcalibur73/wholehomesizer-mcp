@@ -1,0 +1,6 @@
+site_name: WholeHomeSizer MCP Documentation
+site_url: !ENV READTHEDOCS_CANONICAL_URL
+theme:
+  name: material
+nav:
+  - Home: index.md
